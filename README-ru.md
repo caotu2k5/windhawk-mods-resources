@@ -1,6 +1,6 @@
 # Modern Run Dialog UI
 
-[English](README.md) · [Tiếng Việt](README.vi.md) · **Русский**
+[English](README.md) · [Tiếng Việt](README-vi.md) · **Русский**
 
 Modern Run Dialog UI заменяет окно **«Выполнить»** (**Win + R**) и диалог **«Запустить новую задачу»** в Диспетчере задач на настраиваемое окно для запуска приложений, открытия файлов и выполнения команд.
 
